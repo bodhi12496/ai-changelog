@@ -1,99 +1,99 @@
 {
- "generated_at": "2026-11-28T20:11:41Z",
+ "generated_at": "2026-11-29T07:35:23Z",
  "sources": {
   "arXiv": {
    "ok": true,
    "count": 150,
-   "ms": 588
+   "ms": 663
   },
   "Hugging Face Papers": {
    "ok": true,
    "count": 50,
-   "ms": 184
+   "ms": 177
   },
   "Hugging Face Models": {
    "ok": true,
    "count": 40,
-   "ms": 62
+   "ms": 102
   },
   "Hugging Face Spaces": {
    "ok": true,
    "count": 30,
-   "ms": 117
+   "ms": 122
   },
   "GitHub": {
    "ok": true,
-   "count": 84,
-   "ms": 28004
+   "count": 85,
+   "ms": 27931
   },
   "Hacker News": {
    "ok": true,
-   "count": 13,
-   "ms": 784
+   "count": 12,
+   "ms": 561
   },
   "Hugging Face Blog": {
    "ok": true,
    "count": 28,
-   "ms": 136
+   "ms": 152
   },
   "Google Research": {
    "ok": true,
    "count": 9,
-   "ms": 586
+   "ms": 612
   },
   "Google DeepMind": {
-   "ok": false,
-   "count": 0,
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+   "ok": true,
+   "count": 13,
+   "ms": 164
   },
   "OpenAI": {
    "ok": true,
-   "count": 90,
-   "ms": 150
+   "count": 89,
+   "ms": 152
   },
   "Microsoft Research": {
    "ok": true,
    "count": 7,
-   "ms": 406
+   "ms": 272
   },
   "AWS Machine Learning": {
    "ok": true,
    "count": 20,
-   "ms": 149
+   "ms": 70
   },
   "Berkeley AI Research": {
    "ok": true,
    "count": 1,
-   "ms": 497
+   "ms": 335
   },
   "MIT Technology Review": {
    "ok": true,
    "count": 10,
-   "ms": 86
+   "ms": 55
   },
   "KDnuggets": {
    "ok": true,
    "count": 10,
-   "ms": 110
+   "ms": 42
   },
   "Ahead of AI": {
    "ok": true,
    "count": 1,
-   "ms": 199
+   "ms": 167
   },
   "Import AI": {
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 4,
+   "ms": 65
   },
   "Simon Willison": {
    "ok": true,
    "count": 30,
-   "ms": 73
+   "ms": 50
   },
   "AI summaries": {
    "ok": true,
-   "count": 20,
+   "count": 18,
    "requests": 2,
    "model": "Google Gemini / gemini-flash-lite-latest"
   }
