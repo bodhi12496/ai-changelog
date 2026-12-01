@@ -1,99 +1,99 @@
 {
- "generated_at": "2026-11-30T08:32:59Z",
+ "generated_at": "2026-12-01T02:20:06Z",
  "sources": {
   "arXiv": {
    "ok": true,
    "count": 150,
-   "ms": 1558
+   "ms": 15616
   },
   "Hugging Face Papers": {
    "ok": true,
    "count": 50,
-   "ms": 51
+   "ms": 87
   },
   "Hugging Face Models": {
    "ok": true,
    "count": 40,
-   "ms": 20
+   "ms": 34
   },
   "Hugging Face Spaces": {
    "ok": true,
    "count": 30,
-   "ms": 32
+   "ms": 54
   },
   "GitHub": {
    "ok": true,
-   "count": 93,
-   "ms": 27949
+   "count": 90,
+   "ms": 27451
   },
   "Hacker News": {
    "ok": true,
-   "count": 12,
-   "ms": 519
+   "count": 20,
+   "ms": 683
   },
   "Hugging Face Blog": {
    "ok": true,
-   "count": 28,
-   "ms": 59
+   "count": 31,
+   "ms": 85
   },
   "Google Research": {
    "ok": true,
-   "count": 9,
-   "ms": 663
+   "count": 10,
+   "ms": 407
   },
   "Google DeepMind": {
-   "ok": false,
-   "count": 0,
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+   "ok": true,
+   "count": 12,
+   "ms": 219
   },
   "OpenAI": {
    "ok": true,
-   "count": 87,
-   "ms": 86
+   "count": 90,
+   "ms": 124
   },
   "Microsoft Research": {
    "ok": true,
-   "count": 6,
-   "ms": 116
+   "count": 7,
+   "ms": 185
   },
   "AWS Machine Learning": {
    "ok": true,
    "count": 20,
-   "ms": 34
+   "ms": 157
   },
   "Berkeley AI Research": {
    "ok": true,
    "count": 1,
-   "ms": 896
+   "ms": 507
   },
   "MIT Technology Review": {
    "ok": true,
    "count": 10,
-   "ms": 16
+   "ms": 70
   },
   "KDnuggets": {
    "ok": true,
    "count": 10,
-   "ms": 22
+   "ms": 60
   },
   "Ahead of AI": {
    "ok": true,
    "count": 1,
-   "ms": 63
+   "ms": 105
   },
   "Import AI": {
-   "ok": true,
-   "count": 4,
-   "ms": 33
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   "Simon Willison": {
    "ok": true,
    "count": 30,
-   "ms": 49
+   "ms": 206
   },
   "AI summaries": {
    "ok": true,
-   "count": 178,
+   "count": 184,
    "requests": 19,
    "model": "Google Gemini / gemini-flash-lite-latest"
   }
