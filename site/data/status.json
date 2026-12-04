@@ -1,85 +1,85 @@
 {
- "generated_at": "2026-12-03T07:35:18Z",
+ "generated_at": "2026-12-04T07:58:51Z",
  "sources": {
   "arXiv": {
-   "ok": true,
-   "count": 150,
-   "ms": 596
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Unknown Error"
   },
   "Hugging Face Papers": {
    "ok": true,
    "count": 50,
-   "ms": 175
+   "ms": 155
   },
   "Hugging Face Models": {
    "ok": true,
    "count": 40,
-   "ms": 103
+   "ms": 71
   },
   "Hugging Face Spaces": {
    "ok": true,
    "count": 30,
-   "ms": 175
+   "ms": 122
   },
   "GitHub": {
    "ok": true,
-   "count": 102,
-   "ms": 29784
+   "count": 87,
+   "ms": 28806
   },
   "Hacker News": {
    "ok": true,
-   "count": 21,
-   "ms": 725
+   "count": 27,
+   "ms": 9689
   },
   "Hugging Face Blog": {
    "ok": true,
-   "count": 32,
-   "ms": 181
+   "count": 33,
+   "ms": 149
   },
   "Google Research": {
    "ok": true,
-   "count": 10,
-   "ms": 405
+   "count": 11,
+   "ms": 439
   },
   "Google DeepMind": {
-   "ok": true,
-   "count": 15,
-   "ms": 202
+   "ok": false,
+   "count": 0,
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   "OpenAI": {
    "ok": true,
-   "count": 90,
-   "ms": 122
+   "count": 87,
+   "ms": 138
   },
   "Microsoft Research": {
    "ok": true,
-   "count": 7,
-   "ms": 144
+   "count": 6,
+   "ms": 299
   },
   "AWS Machine Learning": {
    "ok": true,
    "count": 20,
-   "ms": 167
+   "ms": 165
   },
   "Berkeley AI Research": {
    "ok": true,
    "count": 2,
-   "ms": 339
+   "ms": 346
   },
   "MIT Technology Review": {
    "ok": true,
    "count": 10,
-   "ms": 143
+   "ms": 91
   },
   "KDnuggets": {
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 10,
+   "ms": 118
   },
   "Ahead of AI": {
    "ok": true,
    "count": 1,
-   "ms": 109
+   "ms": 161
   },
   "Import AI": {
    "ok": false,
@@ -89,13 +89,16 @@
   "Simon Willison": {
    "ok": true,
    "count": 30,
-   "ms": 76
+   "ms": 175
   },
   "AI summaries": {
    "ok": true,
-   "count": 202,
-   "requests": 22,
-   "model": "Google Gemini / gemini-flash-lite-latest"
+   "count": 40,
+   "requests": 6,
+   "errors": [
+    "Google Gemini / gemini-flash-lite-latest: HTTP 503"
+   ],
+   "model": "Google Gemini / gemini-3.5-flash-lite, Google Gemini / gemini-flash-lite-latest"
   }
  }
 }
