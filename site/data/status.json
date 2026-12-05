@@ -1,85 +1,85 @@
 {
- "generated_at": "2026-12-05T07:55:47Z",
+ "generated_at": "2026-12-05T20:35:40Z",
  "sources": {
   "arXiv": {
    "ok": true,
    "count": 150,
-   "ms": 631
+   "ms": 17090
   },
   "Hugging Face Papers": {
    "ok": true,
    "count": 50,
-   "ms": 155
+   "ms": 62
   },
   "Hugging Face Models": {
    "ok": true,
    "count": 40,
-   "ms": 67
+   "ms": 21
   },
   "Hugging Face Spaces": {
    "ok": true,
    "count": 30,
-   "ms": 122
+   "ms": 46
   },
   "GitHub": {
    "ok": true,
-   "count": 90,
-   "ms": 27967
+   "count": 93,
+   "ms": 26989
   },
   "Hacker News": {
    "ok": true,
-   "count": 26,
-   "ms": 712
+   "count": 21,
+   "ms": 459
   },
   "Hugging Face Blog": {
    "ok": true,
    "count": 32,
-   "ms": 171
+   "ms": 62
   },
   "Google Research": {
    "ok": true,
-   "count": 11,
-   "ms": 562
+   "count": 10,
+   "ms": 287
   },
   "Google DeepMind": {
-   "ok": true,
-   "count": 14,
-   "ms": 203
+   "ok": false,
+   "count": 0,
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   "OpenAI": {
    "ok": true,
-   "count": 84,
-   "ms": 130
+   "count": 81,
+   "ms": 94
   },
   "Microsoft Research": {
    "ok": true,
-   "count": 6,
-   "ms": 285
+   "count": 5,
+   "ms": 135
   },
   "AWS Machine Learning": {
    "ok": true,
    "count": 20,
-   "ms": 213
+   "ms": 52
   },
   "Berkeley AI Research": {
    "ok": true,
    "count": 5,
-   "ms": 339
+   "ms": 560
   },
   "MIT Technology Review": {
    "ok": true,
    "count": 10,
-   "ms": 57
+   "ms": 42
   },
   "KDnuggets": {
    "ok": true,
    "count": 10,
-   "ms": 109
+   "ms": 19
   },
   "Ahead of AI": {
    "ok": true,
    "count": 1,
-   "ms": 141
+   "ms": 85
   },
   "Import AI": {
    "ok": false,
@@ -89,12 +89,12 @@
   "Simon Willison": {
    "ok": true,
    "count": 30,
-   "ms": 117
+   "ms": 63
   },
   "AI summaries": {
    "ok": true,
-   "count": 25,
-   "requests": 4,
+   "count": 13,
+   "requests": 2,
    "model": "Google Gemini / gemini-flash-lite-latest"
   }
  }
