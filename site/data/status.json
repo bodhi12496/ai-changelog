@@ -1,85 +1,85 @@
 {
- "generated_at": "2026-12-04T20:55:32Z",
+ "generated_at": "2026-12-05T07:55:47Z",
  "sources": {
   "arXiv": {
    "ok": true,
    "count": 150,
-   "ms": 435
+   "ms": 631
   },
   "Hugging Face Papers": {
    "ok": true,
    "count": 50,
-   "ms": 80
+   "ms": 155
   },
   "Hugging Face Models": {
    "ok": true,
    "count": 40,
-   "ms": 24
+   "ms": 67
   },
   "Hugging Face Spaces": {
    "ok": true,
    "count": 30,
-   "ms": 47
+   "ms": 122
   },
   "GitHub": {
    "ok": true,
-   "count": 89,
-   "ms": 29293
+   "count": 90,
+   "ms": 27967
   },
   "Hacker News": {
    "ok": true,
-   "count": 24,
-   "ms": 621
+   "count": 26,
+   "ms": 712
   },
   "Hugging Face Blog": {
    "ok": true,
-   "count": 33,
-   "ms": 68
+   "count": 32,
+   "ms": 171
   },
   "Google Research": {
    "ok": true,
    "count": 11,
-   "ms": 377
+   "ms": 562
   },
   "Google DeepMind": {
-   "ok": false,
-   "count": 0,
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+   "ok": true,
+   "count": 14,
+   "ms": 203
   },
   "OpenAI": {
    "ok": true,
-   "count": 86,
-   "ms": 98
+   "count": 84,
+   "ms": 130
   },
   "Microsoft Research": {
    "ok": true,
    "count": 6,
-   "ms": 340
+   "ms": 285
   },
   "AWS Machine Learning": {
    "ok": true,
    "count": 20,
-   "ms": 99
+   "ms": 213
   },
   "Berkeley AI Research": {
    "ok": true,
-   "count": 2,
-   "ms": 556
+   "count": 5,
+   "ms": 339
   },
   "MIT Technology Review": {
    "ok": true,
    "count": 10,
-   "ms": 52
+   "ms": 57
   },
   "KDnuggets": {
    "ok": true,
    "count": 10,
-   "ms": 57
+   "ms": 109
   },
   "Ahead of AI": {
    "ok": true,
    "count": 1,
-   "ms": 132
+   "ms": 141
   },
   "Import AI": {
    "ok": false,
@@ -89,16 +89,13 @@
   "Simon Willison": {
    "ok": true,
    "count": 30,
-   "ms": 134
+   "ms": 117
   },
   "AI summaries": {
    "ok": true,
-   "count": 149,
-   "requests": 16,
-   "errors": [
-    "Google Gemini / gemini-flash-lite-latest: HTTP 503"
-   ],
-   "model": "Google Gemini / gemini-3.5-flash-lite, Google Gemini / gemini-flash-lite-latest"
+   "count": 25,
+   "requests": 4,
+   "model": "Google Gemini / gemini-flash-lite-latest"
   }
  }
 }
