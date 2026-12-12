@@ -1,85 +1,85 @@
 {
- "generated_at": "2026-12-11T15:15:22Z",
+ "generated_at": "2026-12-12T09:40:51Z",
  "sources": {
   "arXiv": {
    "ok": true,
    "count": 150,
-   "ms": 820
+   "ms": 565
   },
   "Hugging Face Papers": {
    "ok": true,
    "count": 50,
-   "ms": 200
+   "ms": 95
   },
   "Hugging Face Models": {
    "ok": true,
    "count": 40,
-   "ms": 125
+   "ms": 33
   },
   "Hugging Face Spaces": {
    "ok": true,
    "count": 30,
-   "ms": 155
+   "ms": 49
   },
   "GitHub": {
    "ok": true,
-   "count": 115,
-   "ms": 28678
+   "count": 108,
+   "ms": 28066
   },
   "Hacker News": {
    "ok": true,
-   "count": 25,
-   "ms": 1143
+   "count": 24,
+   "ms": 708
   },
   "Hugging Face Blog": {
    "ok": true,
-   "count": 35,
-   "ms": 237
+   "count": 34,
+   "ms": 91
   },
   "Google Research": {
    "ok": true,
    "count": 10,
-   "ms": 554
+   "ms": 330
   },
   "Google DeepMind": {
    "ok": true,
    "count": 12,
-   "ms": 617
+   "ms": 108
   },
   "OpenAI": {
    "ok": true,
-   "count": 76,
-   "ms": 132
+   "count": 74,
+   "ms": 114
   },
   "Microsoft Research": {
    "ok": true,
    "count": 5,
-   "ms": 490
+   "ms": 138
   },
   "AWS Machine Learning": {
    "ok": true,
    "count": 20,
-   "ms": 165
+   "ms": 79
   },
   "Berkeley AI Research": {
    "ok": true,
    "count": 4,
-   "ms": 248
+   "ms": 525
   },
   "MIT Technology Review": {
    "ok": true,
    "count": 10,
-   "ms": 176
+   "ms": 44
   },
   "KDnuggets": {
    "ok": true,
    "count": 10,
-   "ms": 145
+   "ms": 60
   },
   "Ahead of AI": {
    "ok": true,
    "count": 1,
-   "ms": 130
+   "ms": 160
   },
   "Import AI": {
    "ok": false,
@@ -89,21 +89,17 @@
   "Simon Willison": {
    "ok": true,
    "count": 30,
-   "ms": 87
+   "ms": 79
   },
   "AI summaries": {
    "ok": true,
-   "count": 154,
-   "note": "stopped early (rate limit or provider unavailable)",
-   "requests": 16,
+   "count": 64,
+   "requests": 8,
    "errors": [
     "Google Gemini / gemini-flash-lite-latest: HTTP 503",
-    "Google Gemini / gemini-3.5-flash-lite: HTTP 503",
-    "Google Gemini / gemini-3.1-flash-lite: HTTP 503",
-    "Google Gemini / gemini-flash-latest: HTTP 503",
-    "Google Gemini: no working models left"
+    "Google Gemini / gemini-3.5-flash-lite: HTTP 503"
    ],
-   "model": "Google Gemini / gemini-3.1-flash-lite"
+   "model": "Google Gemini / gemini-3.1-flash-lite, Google Gemini / gemini-3.5-flash-lite"
   }
  }
 }
