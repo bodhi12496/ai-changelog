@@ -1,85 +1,85 @@
 {
- "generated_at": "2026-12-15T14:00:16Z",
+ "generated_at": "2026-12-16T08:38:56Z",
  "sources": {
   "arXiv": {
    "ok": true,
    "count": 150,
-   "ms": 35409
+   "ms": 591
   },
   "Hugging Face Papers": {
    "ok": true,
    "count": 50,
-   "ms": 123
+   "ms": 188
   },
   "Hugging Face Models": {
    "ok": true,
    "count": 40,
-   "ms": 48
+   "ms": 84
   },
   "Hugging Face Spaces": {
    "ok": true,
    "count": 30,
-   "ms": 62
+   "ms": 92
   },
   "GitHub": {
    "ok": true,
-   "count": 105,
-   "ms": 28701
+   "count": 110,
+   "ms": 29462
   },
   "Hacker News": {
    "ok": true,
-   "count": 16,
-   "ms": 29404
+   "count": 22,
+   "ms": 1043
   },
   "Hugging Face Blog": {
    "ok": true,
-   "count": 33,
-   "ms": 105
+   "count": 34,
+   "ms": 173
   },
   "Google Research": {
    "ok": true,
-   "count": 9,
-   "ms": 368
+   "count": 10,
+   "ms": 464
   },
   "Google DeepMind": {
-   "ok": true,
-   "count": 11,
-   "ms": 310
+   "ok": false,
+   "count": 0,
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   "OpenAI": {
    "ok": true,
-   "count": 77,
-   "ms": 121
+   "count": 74,
+   "ms": 158
   },
   "Microsoft Research": {
    "ok": true,
    "count": 5,
-   "ms": 391
+   "ms": 314
   },
   "AWS Machine Learning": {
    "ok": true,
    "count": 20,
-   "ms": 142
+   "ms": 245
   },
   "Berkeley AI Research": {
    "ok": true,
    "count": 7,
-   "ms": 554
+   "ms": 368
   },
   "MIT Technology Review": {
    "ok": true,
    "count": 10,
-   "ms": 96
+   "ms": 117
   },
   "KDnuggets": {
    "ok": true,
    "count": 10,
-   "ms": 45
+   "ms": 121
   },
   "Ahead of AI": {
    "ok": true,
    "count": 1,
-   "ms": 202
+   "ms": 132
   },
   "Import AI": {
    "ok": false,
@@ -89,12 +89,12 @@
   "Simon Willison": {
    "ok": true,
    "count": 30,
-   "ms": 175
+   "ms": 59
   },
   "AI summaries": {
    "ok": true,
-   "count": 202,
-   "requests": 22,
+   "count": 209,
+   "requests": 23,
    "errors": [
     "Google Gemini / gemini-flash-lite-latest: HTTP 503",
     "Google Gemini / gemini-3.5-flash-lite: HTTP 503"
