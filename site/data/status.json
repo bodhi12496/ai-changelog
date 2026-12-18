@@ -1,85 +1,85 @@
 {
- "generated_at": "2026-12-18T12:53:54Z",
+ "generated_at": "2026-12-18T22:04:48Z",
  "sources": {
   "arXiv": {
    "ok": true,
    "count": 150,
-   "ms": 615
+   "ms": 16242
   },
   "Hugging Face Papers": {
    "ok": true,
    "count": 50,
-   "ms": 140
+   "ms": 171
   },
   "Hugging Face Models": {
    "ok": true,
    "count": 40,
-   "ms": 78
+   "ms": 79
   },
   "Hugging Face Spaces": {
    "ok": true,
    "count": 30,
-   "ms": 89
+   "ms": 98
   },
   "GitHub": {
    "ok": true,
-   "count": 112,
-   "ms": 30685
+   "count": 113,
+   "ms": 29473
   },
   "Hacker News": {
    "ok": true,
-   "count": 27,
-   "ms": 576
+   "count": 21,
+   "ms": 5472
   },
   "Hugging Face Blog": {
    "ok": true,
-   "count": 37,
-   "ms": 111
+   "count": 36,
+   "ms": 97
   },
   "Google Research": {
    "ok": true,
-   "count": 11,
-   "ms": 351
+   "count": 13,
+   "ms": 396
   },
   "Google DeepMind": {
-   "ok": false,
-   "count": 0,
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+   "ok": true,
+   "count": 14,
+   "ms": 594
   },
   "OpenAI": {
    "ok": true,
-   "count": 61,
-   "ms": 185
+   "count": 65,
+   "ms": 288
   },
   "Microsoft Research": {
    "ok": true,
    "count": 3,
-   "ms": 626
+   "ms": 772
   },
   "AWS Machine Learning": {
    "ok": true,
    "count": 20,
-   "ms": 198
+   "ms": 262
   },
   "Berkeley AI Research": {
    "ok": true,
    "count": 7,
-   "ms": 181
+   "ms": 386
   },
   "MIT Technology Review": {
    "ok": true,
    "count": 10,
-   "ms": 111
+   "ms": 118
   },
   "KDnuggets": {
    "ok": true,
    "count": 10,
-   "ms": 84
+   "ms": 111
   },
   "Ahead of AI": {
    "ok": true,
    "count": 1,
-   "ms": 199
+   "ms": 139
   },
   "Import AI": {
    "ok": false,
@@ -89,12 +89,12 @@
   "Simon Willison": {
    "ok": true,
    "count": 30,
-   "ms": 105
+   "ms": 74
   },
   "AI summaries": {
    "ok": true,
-   "count": 9,
-   "requests": 2,
+   "count": 23,
+   "requests": 4,
    "model": "Google Gemini / gemini-flash-lite-latest"
   }
  }
