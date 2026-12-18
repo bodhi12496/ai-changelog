@@ -1,85 +1,85 @@
 {
- "generated_at": "2026-12-17T22:09:44Z",
+ "generated_at": "2026-12-18T05:29:52Z",
  "sources": {
   "arXiv": {
    "ok": true,
    "count": 150,
-   "ms": 548
+   "ms": 578
   },
   "Hugging Face Papers": {
    "ok": true,
    "count": 50,
-   "ms": 184
+   "ms": 65
   },
   "Hugging Face Models": {
    "ok": true,
    "count": 40,
-   "ms": 80
+   "ms": 23
   },
   "Hugging Face Spaces": {
    "ok": true,
    "count": 30,
-   "ms": 89
+   "ms": 27
   },
   "GitHub": {
    "ok": true,
-   "count": 117,
-   "ms": 29586
+   "count": 111,
+   "ms": 27576
   },
   "Hacker News": {
    "ok": true,
    "count": 27,
-   "ms": 1178
+   "ms": 6088
   },
   "Hugging Face Blog": {
    "ok": true,
-   "count": 39,
-   "ms": 142
+   "count": 37,
+   "ms": 74
   },
   "Google Research": {
    "ok": true,
    "count": 11,
-   "ms": 292
+   "ms": 451
   },
   "Google DeepMind": {
    "ok": true,
    "count": 16,
-   "ms": 195
+   "ms": 222
   },
   "OpenAI": {
    "ok": true,
-   "count": 68,
-   "ms": 176
+   "count": 66,
+   "ms": 95
   },
   "Microsoft Research": {
    "ok": true,
    "count": 3,
-   "ms": 310
+   "ms": 155
   },
   "AWS Machine Learning": {
    "ok": true,
    "count": 20,
-   "ms": 412
+   "ms": 249
   },
   "Berkeley AI Research": {
    "ok": true,
    "count": 7,
-   "ms": 393
+   "ms": 670
   },
   "MIT Technology Review": {
    "ok": true,
    "count": 10,
-   "ms": 103
+   "ms": 19
   },
   "KDnuggets": {
    "ok": true,
    "count": 10,
-   "ms": 95
+   "ms": 50
   },
   "Ahead of AI": {
    "ok": true,
    "count": 1,
-   "ms": 229
+   "ms": 104
   },
   "Import AI": {
    "ok": false,
@@ -89,13 +89,16 @@
   "Simon Willison": {
    "ok": true,
    "count": 30,
-   "ms": 114
+   "ms": 45
   },
   "AI summaries": {
    "ok": true,
-   "count": 14,
-   "requests": 3,
-   "model": "Google Gemini / gemini-flash-lite-latest"
+   "count": 168,
+   "requests": 18,
+   "errors": [
+    "Google Gemini / gemini-flash-lite-latest: HTTP 503"
+   ],
+   "model": "Google Gemini / gemini-3.5-flash-lite"
   }
  }
 }
