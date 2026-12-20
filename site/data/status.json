@@ -1,100 +1,100 @@
 {
- "generated_at": "2026-12-19T21:24:59Z",
+ "generated_at": "2026-12-20T05:10:42Z",
  "sources": {
   "arXiv": {
    "ok": true,
    "count": 150,
-   "ms": 566
+   "ms": 863
   },
   "Hugging Face Papers": {
    "ok": true,
    "count": 50,
-   "ms": 180
+   "ms": 153
   },
   "Hugging Face Models": {
    "ok": true,
    "count": 40,
-   "ms": 81
+   "ms": 108
   },
   "Hugging Face Spaces": {
    "ok": true,
    "count": 30,
-   "ms": 105
+   "ms": 132
   },
   "GitHub": {
    "ok": true,
-   "count": 114,
-   "ms": 28677
+   "count": 107,
+   "ms": 27774
   },
   "Hacker News": {
    "ok": true,
-   "count": 21,
-   "ms": 697
+   "count": 26,
+   "ms": 1210
   },
   "Hugging Face Blog": {
    "ok": true,
-   "count": 36,
-   "ms": 83
+   "count": 34,
+   "ms": 113
   },
   "Google Research": {
    "ok": true,
    "count": 13,
-   "ms": 508
+   "ms": 418
   },
   "Google DeepMind": {
    "ok": true,
    "count": 14,
-   "ms": 600
+   "ms": 118
   },
   "OpenAI": {
    "ok": true,
-   "count": 63,
-   "ms": 671
+   "count": 61,
+   "ms": 121
   },
   "Microsoft Research": {
    "ok": true,
    "count": 3,
-   "ms": 456
+   "ms": 640
   },
   "AWS Machine Learning": {
    "ok": true,
    "count": 20,
-   "ms": 225
+   "ms": 80
   },
   "Berkeley AI Research": {
    "ok": true,
    "count": 7,
-   "ms": 417
+   "ms": 424
   },
   "MIT Technology Review": {
    "ok": true,
    "count": 10,
-   "ms": 140
+   "ms": 55
   },
   "KDnuggets": {
    "ok": true,
    "count": 10,
-   "ms": 111
+   "ms": 59
   },
   "Ahead of AI": {
    "ok": true,
    "count": 2,
-   "ms": 159
+   "ms": 123
   },
   "Import AI": {
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 3,
+   "ms": 64
   },
   "Simon Willison": {
    "ok": true,
    "count": 30,
-   "ms": 94
+   "ms": 63
   },
   "AI summaries": {
    "ok": true,
-   "count": 14,
-   "requests": 2,
+   "count": 15,
+   "requests": 3,
    "model": "Google Gemini / gemini-flash-lite-latest"
   }
  }
