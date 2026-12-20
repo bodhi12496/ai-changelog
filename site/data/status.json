@@ -1,100 +1,100 @@
 {
- "generated_at": "2026-12-20T05:10:42Z",
+ "generated_at": "2026-12-20T12:27:34Z",
  "sources": {
   "arXiv": {
    "ok": true,
    "count": 150,
-   "ms": 863
+   "ms": 638
   },
   "Hugging Face Papers": {
    "ok": true,
    "count": 50,
-   "ms": 153
+   "ms": 145
   },
   "Hugging Face Models": {
    "ok": true,
    "count": 40,
-   "ms": 108
+   "ms": 82
   },
   "Hugging Face Spaces": {
    "ok": true,
    "count": 30,
-   "ms": 132
+   "ms": 88
   },
   "GitHub": {
    "ok": true,
-   "count": 107,
-   "ms": 27774
+   "count": 112,
+   "ms": 29785
   },
   "Hacker News": {
    "ok": true,
-   "count": 26,
-   "ms": 1210
+   "count": 24,
+   "ms": 581
   },
   "Hugging Face Blog": {
    "ok": true,
    "count": 34,
-   "ms": 113
+   "ms": 84
   },
   "Google Research": {
    "ok": true,
    "count": 13,
-   "ms": 418
+   "ms": 338
   },
   "Google DeepMind": {
    "ok": true,
    "count": 14,
-   "ms": 118
+   "ms": 70
   },
   "OpenAI": {
    "ok": true,
-   "count": 61,
-   "ms": 121
+   "count": 60,
+   "ms": 206
   },
   "Microsoft Research": {
    "ok": true,
    "count": 3,
-   "ms": 640
+   "ms": 340
   },
   "AWS Machine Learning": {
    "ok": true,
    "count": 20,
-   "ms": 80
+   "ms": 172
   },
   "Berkeley AI Research": {
    "ok": true,
    "count": 7,
-   "ms": 424
+   "ms": 260
   },
   "MIT Technology Review": {
    "ok": true,
    "count": 10,
-   "ms": 55
+   "ms": 103
   },
   "KDnuggets": {
    "ok": true,
    "count": 10,
-   "ms": 59
+   "ms": 84
   },
   "Ahead of AI": {
    "ok": true,
    "count": 2,
-   "ms": 123
+   "ms": 216
   },
   "Import AI": {
-   "ok": true,
-   "count": 3,
-   "ms": 64
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   "Simon Willison": {
    "ok": true,
    "count": 30,
-   "ms": 63
+   "ms": 104
   },
   "AI summaries": {
    "ok": true,
-   "count": 15,
-   "requests": 3,
+   "count": 13,
+   "requests": 2,
    "model": "Google Gemini / gemini-flash-lite-latest"
   }
  }
