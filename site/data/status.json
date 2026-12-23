@@ -1,85 +1,85 @@
 {
- "generated_at": "2026-12-23T06:08:12Z",
+ "generated_at": "2026-12-23T13:55:52Z",
  "sources": {
   "arXiv": {
    "ok": true,
    "count": 150,
-   "ms": 30704
+   "ms": 801
   },
   "Hugging Face Papers": {
    "ok": true,
    "count": 50,
-   "ms": 99
+   "ms": 171
   },
   "Hugging Face Models": {
    "ok": true,
    "count": 40,
-   "ms": 38
+   "ms": 77
   },
   "Hugging Face Spaces": {
    "ok": true,
    "count": 30,
-   "ms": 55
+   "ms": 134
   },
   "GitHub": {
    "ok": true,
-   "count": 110,
-   "ms": 27812
+   "count": 129,
+   "ms": 28688
   },
   "Hacker News": {
    "ok": true,
-   "count": 33,
-   "ms": 1123
+   "count": 38,
+   "ms": 719
   },
   "Hugging Face Blog": {
    "ok": true,
    "count": 34,
-   "ms": 40
+   "ms": 87
   },
   "Google Research": {
    "ok": true,
    "count": 13,
-   "ms": 483
+   "ms": 440
   },
   "Google DeepMind": {
    "ok": true,
    "count": 15,
-   "ms": 131
+   "ms": 169
   },
   "OpenAI": {
    "ok": true,
-   "count": 68,
-   "ms": 111
+   "count": 66,
+   "ms": 150
   },
   "Microsoft Research": {
    "ok": true,
    "count": 3,
-   "ms": 166
+   "ms": 400
   },
   "AWS Machine Learning": {
    "ok": true,
    "count": 20,
-   "ms": 87
+   "ms": 146
   },
   "Berkeley AI Research": {
    "ok": true,
    "count": 9,
-   "ms": 573
+   "ms": 399
   },
   "MIT Technology Review": {
    "ok": true,
    "count": 10,
-   "ms": 78
+   "ms": 102
   },
   "KDnuggets": {
    "ok": true,
    "count": 10,
-   "ms": 71
+   "ms": 132
   },
   "Ahead of AI": {
    "ok": true,
    "count": 4,
-   "ms": 141
+   "ms": 168
   },
   "Import AI": {
    "ok": false,
@@ -89,13 +89,16 @@
   "Simon Willison": {
    "ok": true,
    "count": 30,
-   "ms": 96
+   "ms": 100
   },
   "AI summaries": {
    "ok": true,
-   "count": 182,
-   "requests": 19,
-   "model": "Google Gemini / gemini-flash-lite-latest"
+   "count": 30,
+   "requests": 4,
+   "errors": [
+    "Google Gemini / gemini-flash-lite-latest: HTTP 503"
+   ],
+   "model": "Google Gemini / gemini-3.5-flash-lite, Google Gemini / gemini-flash-lite-latest"
   }
  }
 }
