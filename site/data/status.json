@@ -1,85 +1,85 @@
 {
- "generated_at": "2026-12-24T06:14:43Z",
+ "generated_at": "2026-12-24T14:04:15Z",
  "sources": {
   "arXiv": {
-   "ok": true,
-   "count": 150,
-   "ms": 687
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Unknown Error"
   },
   "Hugging Face Papers": {
    "ok": true,
    "count": 50,
-   "ms": 175
+   "ms": 169
   },
   "Hugging Face Models": {
    "ok": true,
    "count": 40,
-   "ms": 65
+   "ms": 102
   },
   "Hugging Face Spaces": {
    "ok": true,
    "count": 30,
-   "ms": 111
+   "ms": 176
   },
   "GitHub": {
    "ok": true,
-   "count": 142,
-   "ms": 30757
+   "count": 144,
+   "ms": 31186
   },
   "Hacker News": {
    "ok": true,
-   "count": 36,
-   "ms": 4128
+   "count": 35,
+   "ms": 2929
   },
   "Hugging Face Blog": {
    "ok": true,
    "count": 34,
-   "ms": 74
+   "ms": 110
   },
   "Google Research": {
    "ok": true,
    "count": 13,
-   "ms": 473
+   "ms": 796
   },
   "Google DeepMind": {
    "ok": true,
-   "count": 14,
-   "ms": 173
+   "count": 13,
+   "ms": 148
   },
   "OpenAI": {
    "ok": true,
-   "count": 64,
-   "ms": 163
+   "count": 62,
+   "ms": 189
   },
   "Microsoft Research": {
    "ok": true,
    "count": 3,
-   "ms": 205
+   "ms": 464
   },
   "AWS Machine Learning": {
    "ok": true,
    "count": 20,
-   "ms": 191
+   "ms": 157
   },
   "Berkeley AI Research": {
    "ok": true,
    "count": 9,
-   "ms": 431
+   "ms": 247
   },
   "MIT Technology Review": {
    "ok": true,
    "count": 10,
-   "ms": 118
+   "ms": 230
   },
   "KDnuggets": {
    "ok": true,
    "count": 10,
-   "ms": 234
+   "ms": 145
   },
   "Ahead of AI": {
    "ok": true,
    "count": 4,
-   "ms": 156
+   "ms": 132
   },
   "Import AI": {
    "ok": false,
@@ -89,16 +89,13 @@
   "Simon Willison": {
    "ok": true,
    "count": 30,
-   "ms": 67
+   "ms": 89
   },
   "AI summaries": {
    "ok": true,
-   "count": 195,
-   "requests": 20,
-   "errors": [
-    "Google Gemini / gemini-flash-lite-latest: HTTP 503"
-   ],
-   "model": "Google Gemini / gemini-3.5-flash-lite, Google Gemini / gemini-flash-lite-latest"
+   "count": 19,
+   "requests": 3,
+   "model": "Google Gemini / gemini-flash-lite-latest"
   }
  }
 }
