@@ -1,85 +1,85 @@
 {
- "generated_at": "2026-12-24T14:04:15Z",
+ "generated_at": "2026-12-24T23:00:01Z",
  "sources": {
   "arXiv": {
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Unknown Error"
+   "ok": true,
+   "count": 150,
+   "ms": 1017
   },
   "Hugging Face Papers": {
    "ok": true,
    "count": 50,
-   "ms": 169
+   "ms": 159
   },
   "Hugging Face Models": {
    "ok": true,
    "count": 40,
-   "ms": 102
+   "ms": 79
   },
   "Hugging Face Spaces": {
    "ok": true,
    "count": 30,
-   "ms": 176
+   "ms": 123
   },
   "GitHub": {
    "ok": true,
-   "count": 144,
-   "ms": 31186
+   "count": 145,
+   "ms": 30485
   },
   "Hacker News": {
    "ok": true,
-   "count": 35,
-   "ms": 2929
+   "count": 30,
+   "ms": 16966
   },
   "Hugging Face Blog": {
    "ok": true,
    "count": 34,
-   "ms": 110
+   "ms": 81
   },
   "Google Research": {
    "ok": true,
    "count": 13,
-   "ms": 796
+   "ms": 536
   },
   "Google DeepMind": {
-   "ok": true,
-   "count": 13,
-   "ms": 148
+   "ok": false,
+   "count": 0,
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   "OpenAI": {
    "ok": true,
    "count": 62,
-   "ms": 189
+   "ms": 217
   },
   "Microsoft Research": {
    "ok": true,
    "count": 3,
-   "ms": 464
+   "ms": 489
   },
   "AWS Machine Learning": {
    "ok": true,
    "count": 20,
-   "ms": 157
+   "ms": 128
   },
   "Berkeley AI Research": {
    "ok": true,
    "count": 9,
-   "ms": 247
+   "ms": 192
   },
   "MIT Technology Review": {
    "ok": true,
    "count": 10,
-   "ms": 230
+   "ms": 80
   },
   "KDnuggets": {
    "ok": true,
    "count": 10,
-   "ms": 145
+   "ms": 82
   },
   "Ahead of AI": {
    "ok": true,
    "count": 4,
-   "ms": 132
+   "ms": 202
   },
   "Import AI": {
    "ok": false,
@@ -89,11 +89,11 @@
   "Simon Willison": {
    "ok": true,
    "count": 30,
-   "ms": 89
+   "ms": 97
   },
   "AI summaries": {
    "ok": true,
-   "count": 19,
+   "count": 16,
    "requests": 3,
    "model": "Google Gemini / gemini-flash-lite-latest"
   }
