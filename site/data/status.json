@@ -1,85 +1,85 @@
 {
- "generated_at": "2026-12-25T13:59:42Z",
+ "generated_at": "2026-12-25T22:59:45Z",
  "sources": {
   "arXiv": {
    "ok": true,
    "count": 150,
-   "ms": 611
+   "ms": 617
   },
   "Hugging Face Papers": {
    "ok": true,
    "count": 50,
-   "ms": 261
+   "ms": 209
   },
   "Hugging Face Models": {
    "ok": true,
    "count": 40,
-   "ms": 112
+   "ms": 87
   },
   "Hugging Face Spaces": {
    "ok": true,
    "count": 30,
-   "ms": 155
+   "ms": 129
   },
   "GitHub": {
    "ok": true,
-   "count": 144,
-   "ms": 28404
+   "count": 146,
+   "ms": 30063
   },
   "Hacker News": {
    "ok": true,
-   "count": 18,
-   "ms": 14070
+   "count": 15,
+   "ms": 36020
   },
   "Hugging Face Blog": {
    "ok": true,
    "count": 33,
-   "ms": 117
+   "ms": 141
   },
   "Google Research": {
    "ok": true,
-   "count": 13,
-   "ms": 415
+   "count": 12,
+   "ms": 384
   },
   "Google DeepMind": {
-   "ok": false,
-   "count": 0,
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+   "ok": true,
+   "count": 13,
+   "ms": 215
   },
   "OpenAI": {
    "ok": true,
    "count": 62,
-   "ms": 147
+   "ms": 198
   },
   "Microsoft Research": {
    "ok": true,
    "count": 3,
-   "ms": 282
+   "ms": 383
   },
   "AWS Machine Learning": {
    "ok": true,
    "count": 20,
-   "ms": 179
+   "ms": 186
   },
   "Berkeley AI Research": {
    "ok": true,
    "count": 9,
-   "ms": 264
+   "ms": 468
   },
   "MIT Technology Review": {
    "ok": true,
    "count": 10,
-   "ms": 248
+   "ms": 120
   },
   "KDnuggets": {
    "ok": true,
    "count": 10,
-   "ms": 173
+   "ms": 100
   },
   "Ahead of AI": {
    "ok": true,
    "count": 4,
-   "ms": 143
+   "ms": 233
   },
   "Import AI": {
    "ok": false,
@@ -89,12 +89,12 @@
   "Simon Willison": {
    "ok": true,
    "count": 30,
-   "ms": 101
+   "ms": 144
   },
   "AI summaries": {
    "ok": true,
-   "count": 6,
-   "requests": 1,
+   "count": 16,
+   "requests": 2,
    "model": "Google Gemini / gemini-flash-lite-latest"
   }
  }
