@@ -1,45 +1,45 @@
 {
- "generated_at": "2026-12-24T23:00:01Z",
+ "generated_at": "2026-12-25T06:13:49Z",
  "sources": {
   "arXiv": {
    "ok": true,
    "count": 150,
-   "ms": 1017
+   "ms": 632
   },
   "Hugging Face Papers": {
    "ok": true,
    "count": 50,
-   "ms": 159
+   "ms": 164
   },
   "Hugging Face Models": {
    "ok": true,
    "count": 40,
-   "ms": 79
+   "ms": 68
   },
   "Hugging Face Spaces": {
    "ok": true,
    "count": 30,
-   "ms": 123
+   "ms": 132
   },
   "GitHub": {
    "ok": true,
-   "count": 145,
-   "ms": 30485
+   "count": 142,
+   "ms": 28126
   },
   "Hacker News": {
    "ok": true,
-   "count": 30,
-   "ms": 16966
+   "count": 28,
+   "ms": 1558
   },
   "Hugging Face Blog": {
    "ok": true,
-   "count": 34,
-   "ms": 81
+   "count": 33,
+   "ms": 92
   },
   "Google Research": {
    "ok": true,
    "count": 13,
-   "ms": 536
+   "ms": 435
   },
   "Google DeepMind": {
    "ok": false,
@@ -49,37 +49,37 @@
   "OpenAI": {
    "ok": true,
    "count": 62,
-   "ms": 217
+   "ms": 158
   },
   "Microsoft Research": {
    "ok": true,
    "count": 3,
-   "ms": 489
+   "ms": 224
   },
   "AWS Machine Learning": {
    "ok": true,
    "count": 20,
-   "ms": 128
+   "ms": 204
   },
   "Berkeley AI Research": {
    "ok": true,
    "count": 9,
-   "ms": 192
+   "ms": 499
   },
   "MIT Technology Review": {
    "ok": true,
    "count": 10,
-   "ms": 80
+   "ms": 86
   },
   "KDnuggets": {
    "ok": true,
    "count": 10,
-   "ms": 82
+   "ms": 111
   },
   "Ahead of AI": {
    "ok": true,
    "count": 4,
-   "ms": 202
+   "ms": 144
   },
   "Import AI": {
    "ok": false,
@@ -89,12 +89,12 @@
   "Simon Willison": {
    "ok": true,
    "count": 30,
-   "ms": 97
+   "ms": 80
   },
   "AI summaries": {
    "ok": true,
-   "count": 16,
-   "requests": 3,
+   "count": 157,
+   "requests": 16,
    "model": "Google Gemini / gemini-flash-lite-latest"
   }
  }
