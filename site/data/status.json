@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-31T19:55:51Z",
+ "generated_at": "2027-01-01T07:02:59Z",
  "sources": {
   "arXiv": {
    "ok": true,
    "count": 150,
-   "ms": 1125
+   "ms": 1645
   },
   "Hugging Face Papers": {
    "ok": true,
    "count": 50,
-   "ms": 162
+   "ms": 192
   },
   "Hugging Face Models": {
    "ok": true,
    "count": 40,
-   "ms": 99
+   "ms": 82
   },
   "Hugging Face Spaces": {
    "ok": true,
@@ -23,78 +23,78 @@
   },
   "GitHub": {
    "ok": true,
-   "count": 107,
-   "ms": 28175
+   "count": 99,
+   "ms": 28972
   },
   "Hacker News": {
    "ok": true,
-   "count": 27,
-   "ms": 574
+   "count": 30,
+   "ms": 3830
   },
   "Hugging Face Blog": {
    "ok": true,
-   "count": 27,
-   "ms": 104
+   "count": 26,
+   "ms": 90
   },
   "Google Research": {
    "ok": true,
    "count": 11,
-   "ms": 560
+   "ms": 401
   },
   "Google DeepMind": {
-   "ok": false,
-   "count": 0,
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+   "ok": true,
+   "count": 12,
+   "ms": 176
   },
   "OpenAI": {
    "ok": true,
-   "count": 58,
-   "ms": 134
+   "count": 54,
+   "ms": 218
   },
   "Microsoft Research": {
    "ok": true,
    "count": 2,
-   "ms": 693
+   "ms": 404
   },
   "AWS Machine Learning": {
    "ok": true,
    "count": 20,
-   "ms": 78
+   "ms": 215
   },
   "Berkeley AI Research": {
    "ok": true,
    "count": 9,
-   "ms": 250
+   "ms": 336
   },
   "MIT Technology Review": {
    "ok": true,
    "count": 10,
-   "ms": 61
+   "ms": 140
   },
   "KDnuggets": {
    "ok": true,
    "count": 10,
-   "ms": 65
+   "ms": 99
   },
   "Ahead of AI": {
    "ok": true,
    "count": 5,
-   "ms": 175
+   "ms": 222
   },
   "Import AI": {
-   "ok": true,
-   "count": 1,
-   "ms": 73
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   "Simon Willison": {
    "ok": true,
    "count": 30,
-   "ms": 73
+   "ms": 117
   },
   "AI summaries": {
    "ok": true,
-   "count": 24,
-   "requests": 3,
+   "count": 159,
+   "requests": 17,
    "model": "Google Gemini / gemini-flash-lite-latest"
   }
  }
