@@ -1,85 +1,85 @@
 {
- "generated_at": "2027-01-01T07:02:59Z",
+ "generated_at": "2027-01-01T19:56:00Z",
  "sources": {
   "arXiv": {
    "ok": true,
    "count": 150,
-   "ms": 1645
+   "ms": 593
   },
   "Hugging Face Papers": {
    "ok": true,
    "count": 50,
-   "ms": 192
+   "ms": 207
   },
   "Hugging Face Models": {
    "ok": true,
    "count": 40,
-   "ms": 82
+   "ms": 75
   },
   "Hugging Face Spaces": {
    "ok": true,
    "count": 30,
-   "ms": 141
+   "ms": 120
   },
   "GitHub": {
    "ok": true,
-   "count": 99,
-   "ms": 28972
+   "count": 105,
+   "ms": 28262
   },
   "Hacker News": {
    "ok": true,
-   "count": 30,
-   "ms": 3830
+   "count": 32,
+   "ms": 776
   },
   "Hugging Face Blog": {
    "ok": true,
-   "count": 26,
-   "ms": 90
+   "count": 25,
+   "ms": 89
   },
   "Google Research": {
    "ok": true,
    "count": 11,
-   "ms": 401
+   "ms": 551
   },
   "Google DeepMind": {
-   "ok": true,
-   "count": 12,
-   "ms": 176
+   "ok": false,
+   "count": 0,
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   "OpenAI": {
    "ok": true,
-   "count": 54,
-   "ms": 218
+   "count": 53,
+   "ms": 94
   },
   "Microsoft Research": {
    "ok": true,
    "count": 2,
-   "ms": 404
+   "ms": 513
   },
   "AWS Machine Learning": {
    "ok": true,
    "count": 20,
-   "ms": 215
+   "ms": 100
   },
   "Berkeley AI Research": {
    "ok": true,
-   "count": 9,
-   "ms": 336
+   "count": 8,
+   "ms": 66
   },
   "MIT Technology Review": {
    "ok": true,
    "count": 10,
-   "ms": 140
+   "ms": 81
   },
   "KDnuggets": {
    "ok": true,
    "count": 10,
-   "ms": 99
+   "ms": 57
   },
   "Ahead of AI": {
    "ok": true,
    "count": 5,
-   "ms": 222
+   "ms": 84
   },
   "Import AI": {
    "ok": false,
@@ -89,12 +89,12 @@
   "Simon Willison": {
    "ok": true,
    "count": 30,
-   "ms": 117
+   "ms": 78
   },
   "AI summaries": {
    "ok": true,
-   "count": 159,
-   "requests": 17,
+   "count": 9,
+   "requests": 2,
    "model": "Google Gemini / gemini-flash-lite-latest"
   }
  }
